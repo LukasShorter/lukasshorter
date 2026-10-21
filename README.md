@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/shorter.capital">Instagram</a>
 </p>
 
-I'm a Chemical Engineering student at Houston Community College I spend most of my time and energy building. The instinct behind everything I do is the same one that draws me toward private equity: find something with real fundamentals, make it sharper, and let the system compound.
+I'm a Chemical Engineering student I spend most of my time and energy building. The instinct behind everything I do is the same one that draws me toward private equity: find something with real fundamentals, make it sharper, and let the system compound.
 
 These repos are where that happens in public — software, operating tools, and the occasional financial model. Less talk, more shipping.
 

@@ -19,7 +19,7 @@ I'm a founder who likes turning ideas into working things — products, companie
 
 - 🏗️ Founder of **GroundCall** — terrain intelligence for land surveyors
 - 📈 Founder & Managing Partner of **Shorter Capital** — strategic advisory, business development, and investing
-- 🎓 Studying International Business at Houston Community College
+- 🎓 Studying International Business
 - 🎯 Goal: become as versatile and capable as possible across every domain I touch
 
 ---

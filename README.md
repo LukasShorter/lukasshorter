@@ -1,34 +1,71 @@
 <h1 align="center">Lukas Shorter</h1>
+
 <p align="center">
-  <strong>Founder &amp; Operator · Houston, TX</strong><br>
-  Building companies and the systems that scale them — on the way to a private equity firm of my own.
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/lukasshorter">LinkedIn</a> ·
-  <a href="https://www.instagram.com/shorter.capital">Instagram</a>
+  <b>Founder · Operator · Builder</b><br/>
+  Building in public across software, real assets, and capital — Houston, TX
 </p>
 
-I'm a Chemical Engineering student I spend most of my time and energy building. The instinct behind everything I do is the same one that draws me toward private equity: find something with real fundamentals, make it sharper, and let the system compound.
+<p align="center">
+  <a href="https://x.com/ShorterLukas"><img src="https://img.shields.io/badge/X-@ShorterLukas-0A0C12?style=flat&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://instagram.com/shorter.capital"><img src="https://img.shields.io/badge/Instagram-@shorter.capital-2F6BFF?style=flat&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:shorter.lukas@gmail.com"><img src="https://img.shields.io/badge/Email-shorter.lukas%40gmail.com-0A0C12?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-These repos are where that happens in public — software, operating tools, and the occasional financial model. Less talk, more shipping.
+---
 
-What I'm building
+### 👋 About me
 
-ProjectWhat it isTerraMeasureAI-powered terrain analysis for land surveyors — a 60-second go/no-go pre-screen that takes physical strain off crews. Accuracy first.Foundry AdvisoryPremium strategic consulting for Sun Belt home-services operators. Growth and margin diagnostics that turn visions into realities.Operating toolsThe systems behind the ventures — CRMs, dashboards, and marketing studios I build to run lean.PE/VC modelsLBO models, comps, and interactive deal simulations. Reps toward the long game.
+I'm a founder who likes turning ideas into working things — products, companies, and deals. I work at the intersection of **technology** and **real assets**, and I document the process openly.
 
-What I'm about
+- 🏗️ Founder of **GroundCall** — terrain intelligence for land surveyors
+- 📈 Founder & Managing Partner of **Shorter Capital** — strategic advisory, business development, and investing
+- 🎓 Studying International Business at Houston Community College
+- 🎯 Goal: become as versatile and capable as possible across every domain I touch
 
+---
 
-Operator's mindset — I'd rather build the thing than describe it.
-Precision where it counts — accuracy and discipline over flash.
-Faith and community — kept in the picture, most directly through Wise Counsel.
-The long game — every project is a rep toward my own firm.
+### 🚀 What I'm building
 
+#### 🛰️ GroundCall
+**The site-feasibility pre-screen for land surveyors** — a defensible go/no-go terrain decision in about 60 seconds, before anyone drives out to the site.
 
-Find me everywhere
+- Draw a point or polygon on a map and pull public USGS, FEMA, and NASA data
+- Get slope, buildable %, elevation profile, cut/fill volume, and flood / fire / heat / wind risk
+- 3D terrain views and shareable site reports with a score, risk flags, and error bounds
+- Mission: take physical strain off surveyors by screening sites before people are sent out
 
-Lukas Shorter across the board — same name, same work, one person.
+> Outputs are preliminary and uncertified — a pre-screen, not a replacement for a licensed survey.
 
- 📍 Houston, Texas
+#### 🏛️ Shorter Capital
+A Houston-based firm leading with strategic advisory and business development, with capital deployed downstream of those relationships — from lower-middle-market acquisitions to early-stage technology.
 
-<sub>"Commit your work to the Lord, and your plans will be established." — Proverbs 16:3</sub>
+Tools built along the way include a quality-of-earnings screener, a SAFE/dilution calculator, and deal-screening workflows.
+
+---
+
+### 🧰 How I work
+
+| Area | Focus |
+|---|---|
+| **Product** | Product strategy, positioning, specs, and roadmaps |
+| **Geospatial** | Terrain analysis, public elevation & hazard data, site feasibility |
+| **Finance** | Deal screening, financial modeling, investment memos |
+| **Growth** | Brand building, content, and social media |
+
+---
+
+### 📫 Let's connect
+
+I'm always open to talking with **engineers**, **surveyors**, and **operators** — especially anyone interested in geospatial software or building something from zero.
+
+Reach me on [X](https://x.com/ShorterLukas) or at **shorter.lukas@gmail.com**.
+
+<!--
+Optional GitHub stats — replace YOUR_USERNAME with your GitHub username, then remove these comment markers:
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0A0C12&title_color=2F6BFF&icon_color=2F6BFF&text_color=FFFFFF" alt="GitHub stats"/>
+</p>
+-->
+
+<p align="center"><i>Building in public. Faith, discipline, and execution.</i></p>
